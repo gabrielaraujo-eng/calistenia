@@ -1,6 +1,6 @@
 # CALISTENIA
 
-![Banner do CALISTENIA](assets/calistenia-banner.svg)
+![Banner do CALISTENIA](assets/calistenia-banner.png)
 
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/calistenia)
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/calistenia)
@@ -43,8 +43,8 @@ Não há React, Vue, Angular, TypeScript, Bootstrap, Tailwind, Node.js, PHP, ban
 ```text
 calistenia/
 ├── .github/workflows/pages.yml
-├── assets/calistenia-banner.svg
-├── assets/icon.svg
+├── assets/calistenia-banner.png
+├── assets/icon.png
 ├── css/style.css
 ├── js/app.js
 ├── 404.html
